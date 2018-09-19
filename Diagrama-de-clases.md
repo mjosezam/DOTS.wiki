@@ -1,0 +1,1 @@
+La siguiente imagen es el primer diagrma de clases, realizado antes de empezar la programacion 
