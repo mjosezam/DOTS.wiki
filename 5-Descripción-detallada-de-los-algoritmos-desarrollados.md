@@ -1,0 +1,31 @@
+Interfaz 
+Main 
+Start(): se crea para la creación del menú del juego 
+setScene(): es una función que crea otra ventana donde se encontrara la malla de juego y esto sucede porque se encuentra asociada a un botón 
+Controller
+OnExitButtonClicked(): función realizada para poder cerrar el juego mediante una imagen 
+Las tres funciones siguientes son para los hacer ciertos “anchorepane” visibles o invisibles 
+onOkButtonClicked()
+onPlayButtonClicked()
+onGame()
+
+Sample
+
+Game_Controller
+Game_Controller()
+onExitButton()
+Coordinate ()
+
+Fill
+Fill()
+Polygon()
+
+Segmento
+Segmento(): constructor 
+endVali(): verifica que la selección del segundo punto haya sido dentro del algún punto 
+verif(): recibe una variable del servidor donde dice si la línea que desea crear ya existe o no 
+drawLine(): verifica que la selección del primer punto haya sido dentro del algún punto
+
+Vertices 
+Vertices(): crea un array de las coordenadas encontradas en los puntos 
+Game
