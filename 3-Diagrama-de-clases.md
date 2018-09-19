@@ -1,1 +1,1 @@
-La siguiente imagen es el primer diagrma de clases, realizado antes de realizar la programacion 
+La siguiente imagen es el primer diagrama de clases, realizado antes de realizar la programación 
