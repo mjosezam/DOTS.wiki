@@ -29,3 +29,13 @@ drawLine(): verifica que la selección del primer punto haya sido dentro del alg
 Vertices 
 Vertices(): crea un array de las coordenadas encontradas en los puntos 
 Game
+
+
+Node
+Node(): crea nodos para luego estos ser agregados a una lista, ya sea doblemente enlazada o simple.
+setLineas(): establece las lineas que involucran al nodo.
+
+SimpleLinkedList
+SimpleLinkedList(): crea listas simplemente enlazadas.
+isEmpty(): boolean sobre la cantidad de elementos que contiene
+
