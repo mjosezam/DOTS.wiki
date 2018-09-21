@@ -1,5 +1,6 @@
-**Interfaz **
-**Main **
+**Interfaz**
+
+**Main**
 
 Start(): la funcion de este metodo es la creacion del menu de seleccion del juego 
 
