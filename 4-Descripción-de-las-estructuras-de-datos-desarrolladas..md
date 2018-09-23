@@ -1,4 +1,4 @@
-Listas 
+Como se ha mencionado anteriormente el modelaje de la malla del juego de debe hacer por una lista de lista, por lo que deben ser creadas desde el inicio, ;lo primero que se crea es una clase node donde se asiganara las diferentes secciones enlazadas a el, pero todas hacia null, seguidamente se crea una lista doblemente enlazada donde se le va asiganando los nodos adyacentes 
 
-Listas doblemente enlazadas 
+Tambien se debe crear una lista que contendra la lista anteriorme creada 
 
